@@ -8,7 +8,7 @@
       "price": 25000000,
       "featured": true,
       "images": [],
-      "created_date": 1768838601446
+      "created_date": 1768913950650
     },
     {
       "id": "prop_2",
@@ -18,7 +18,7 @@
       "price": 45000000,
       "featured": false,
       "images": [],
-      "created_date": 1768838501446
+      "created_date": 1768913850650
     },
     {
       "id": "prop_3",
@@ -28,7 +28,7 @@
       "price": 65000000,
       "featured": true,
       "images": [],
-      "created_date": 1768838401446
+      "created_date": 1768913750650
     },
     {
       "id": "prop_4",
@@ -38,7 +38,7 @@
       "price": 35000000,
       "featured": false,
       "images": [],
-      "created_date": 1768838301446
+      "created_date": 1768913650650
     },
     {
       "id": "prop_5",
@@ -48,7 +48,7 @@
       "price": 80000000,
       "featured": true,
       "images": [],
-      "created_date": 1768838201446
+      "created_date": 1768913550650
     },
     {
       "id": "prop_6",
@@ -58,7 +58,7 @@
       "price": 75000000,
       "featured": false,
       "images": [],
-      "created_date": 1768838101446
+      "created_date": 1768913450650
     },
     {
       "id": "prop_7",
@@ -68,7 +68,7 @@
       "price": 18000000,
       "featured": false,
       "images": [],
-      "created_date": 1768838001446
+      "created_date": 1768913350650
     },
     {
       "id": "prop_8",
@@ -78,7 +78,7 @@
       "price": 120000000,
       "featured": true,
       "images": [],
-      "created_date": 1768837901446
+      "created_date": 1768913250650
     },
     {
       "id": "prop_9",
@@ -88,7 +88,7 @@
       "price": 22000000,
       "featured": false,
       "images": [],
-      "created_date": 1768837801446
+      "created_date": 1768913150650
     },
     {
       "id": "prop_10",
@@ -98,7 +98,7 @@
       "price": 55000000,
       "featured": true,
       "images": [],
-      "created_date": 1768837701446
+      "created_date": 1768913050650
     },
     {
       "id": "prop_11",
@@ -108,7 +108,7 @@
       "price": 45000000,
       "featured": false,
       "images": [],
-      "created_date": 1768837601446
+      "created_date": 1768912950650
     },
     {
       "id": "prop_12",
@@ -118,7 +118,7 @@
       "price": 95000000,
       "featured": true,
       "images": [],
-      "created_date": 1768837501446
+      "created_date": 1768912850650
     }
   ],
   "agents": [
