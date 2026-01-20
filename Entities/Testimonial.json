@@ -1,0 +1,40 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Customer name"
+    },
+    "photo": {
+      "type": "string",
+      "description": "Customer photo URL"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "Customer testimonial text"
+    },
+    "rating": {
+      "type": "number",
+      "default": 5,
+      "description": "Rating out of 5"
+    },
+    "property_id": {
+      "type": "string",
+      "description": "Related property ID (optional)"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Related agent ID (optional)"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Featured on homepage"
+    }
+  },
+  "required": [
+    "name",
+    "feedback"
+  ]
+}

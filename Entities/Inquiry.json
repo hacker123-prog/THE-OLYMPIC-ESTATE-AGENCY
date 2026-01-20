@@ -1,0 +1,52 @@
+{
+  "name": "Inquiry",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Inquirer's name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "message": {
+      "type": "string",
+      "description": "Inquiry message"
+    },
+    "property_id": {
+      "type": "string",
+      "description": "Related property ID"
+    },
+    "property_title": {
+      "type": "string",
+      "description": "Property title for reference"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "ID of the agent being contacted"
+    },
+    "agent_name": {
+      "type": "string",
+      "description": "Name of the agent for reference"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "closed"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "name",
+    "phone",
+    "message"
+  ]
+}

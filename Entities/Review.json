@@ -1,0 +1,40 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "rating": {
+      "type": "number",
+      "description": "Rating out of 5"
+    },
+    "comment": {
+      "type": "string",
+      "description": "Review comment"
+    },
+    "property_id": {
+      "type": "string",
+      "description": "Property being reviewed (optional)"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent being reviewed (optional)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "default": "pending",
+      "description": "Moderation status"
+    },
+    "reviewer_name": {
+      "type": "string",
+      "description": "Name of reviewer"
+    }
+  },
+  "required": [
+    "rating",
+    "comment"
+  ]
+}

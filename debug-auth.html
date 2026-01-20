@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Auth</title>
+</head>
+<body>
+    <h1>Authentication Debug</h1>
+    <button onclick="checkStorage()">Check LocalStorage</button>
+    <button onclick="testLogin()">Test Login</button>
+    <button onclick="testRegister()">Test Register</button>
+    <button onclick="clearStorage()">Clear Storage</button>
+    <div id="result"></div>
+    
+    <script>
+        function checkStorage() {
+            const token = localStorage.getItem('authToken');
+            const user = localStorage.getItem('currentUser');
+            document.getElementById('result').innerHTML = `
+                <h3>LocalStorage Contents:</h3>
+                <p><strong>Token:</strong> ${token || 'None'}</p>
+                <p><strong>User:</strong> ${user || 'None'}</p>
+            `;
+        }
+        
+        async function testLogin() {
+            try {
+                const response = await fetch('http://localhost:3001/api/auth/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        email: 'admin@example.com',
+                        password: 'password'
+                    })
+                });
+                const result = await response.json();
+                localStorage.setItem('authToken', result.token);
+                localStorage.setItem('currentUser', JSON.stringify(result.user));
+                document.getElementById('result').innerHTML = '<h3>Login Successful!</h3><pre>' + JSON.stringify(result, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('result').innerHTML = 'Login Error: ' + error.message;
+            }
+        }
+        
+        async function testRegister() {
+            try {
+                const response = await fetch('http://localhost:3001/api/auth/register', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        full_name: 'Debug User',
+                        email: 'debug@example.com',
+                        password: 'password',
+                        phone: '123456789',
+                        role: 'user'
+                    })
+                });
+                const result = await response.json();
+                if (result.token) {
+                    localStorage.setItem('authToken', result.token);
+                    localStorage.setItem('currentUser', JSON.stringify(result.user));
+                }
+                document.getElementById('result').innerHTML = '<h3>Registration Result:</h3><pre>' + JSON.stringify(result, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('result').innerHTML = 'Registration Error: ' + error.message;
+            }
+        }
+        
+        function clearStorage() {
+            localStorage.removeItem('authToken');
+            localStorage.removeItem('currentUser');
+            document.getElementById('result').innerHTML = 'Storage cleared!';
+        }
+        
+        // Auto-check storage on load
+        checkStorage();
+    </script>
+</body>
+</html>

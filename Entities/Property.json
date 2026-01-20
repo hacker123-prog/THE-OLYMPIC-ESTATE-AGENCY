@@ -1,0 +1,137 @@
+{
+  "name": "Property",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Property title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description"
+    },
+    "property_type": {
+      "type": "string",
+      "enum": [
+        "house",
+        "apartment",
+        "plot",
+        "commercial",
+        "penthouse"
+      ],
+      "description": "Type of property"
+    },
+    "listing_type": {
+      "type": "string",
+      "enum": [
+        "sale",
+        "rent"
+      ],
+      "description": "For sale or rent"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in PKR"
+    },
+    "location": {
+      "type": "string",
+      "enum": [
+        "DHA Phase 1",
+        "DHA Phase 2",
+        "DHA Phase 2 Extension",
+        "DHA Phase 3",
+        "DHA Phase 4",
+        "DHA Phase 5",
+        "DHA Phase 6",
+        "DHA Phase 7",
+        "DHA Phase 7 Extension",
+        "DHA Phase 8",
+        "DHA City Karachi",
+        "Creek Vista",
+        "Emaar Crescent Bay",
+        "Defence View",
+        "Bukhari Commercial",
+        "Khayaban-e-Shahbaz",
+        "Saba Commercial",
+        "Badar Commercial",
+        "Ittehad Commercial",
+        "Zamzama Commercial",
+        "Sehar Commercial",
+        "Tauheed Commercial",
+        "Khayaban-e-Ittehad",
+        "Khayaban-e-Hafiz",
+        "Khayaban-e-Bahria",
+        "Khayaban-e-Shamsheer",
+        "26th Street",
+        "Abdul Sattar Edhi Avenue"
+      ],
+      "description": "DHA location"
+    },
+    "bedrooms": {
+      "type": "number",
+      "description": "Number of bedrooms"
+    },
+    "bathrooms": {
+      "type": "number",
+      "description": "Number of bathrooms"
+    },
+    "area_sqft": {
+      "type": "number",
+      "description": "Area in square feet"
+    },
+    "area_sqyd": {
+      "type": "number",
+      "description": "Area in square yards"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Property images"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "Property video tour URL"
+    },
+    "virtual_tour": {
+      "type": "string",
+      "description": "360 virtual tour URL or embed code"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Featured property"
+    },
+    "amenities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Property amenities"
+    },
+    "contact_phone": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "sold",
+        "rented"
+      ],
+      "default": "available"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "ID of the agent representing this property"
+    }
+  },
+  "required": [
+    "title",
+    "property_type",
+    "listing_type",
+    "price",
+    "location"
+  ]
+}

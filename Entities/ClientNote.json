@@ -1,0 +1,39 @@
+{
+  "name": "ClientNote",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Related client ID"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent who created the note"
+    },
+    "note_type": {
+      "type": "string",
+      "enum": [
+        "call",
+        "email",
+        "meeting",
+        "property_viewing",
+        "general"
+      ],
+      "description": "Type of communication"
+    },
+    "content": {
+      "type": "string",
+      "description": "Note content"
+    },
+    "property_id": {
+      "type": "string",
+      "description": "Related property ID (optional)"
+    }
+  },
+  "required": [
+    "client_id",
+    "agent_id",
+    "note_type",
+    "content"
+  ]
+}

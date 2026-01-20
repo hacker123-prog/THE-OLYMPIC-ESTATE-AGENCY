@@ -1,0 +1,48 @@
+{
+  "name": "FollowUp",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "Related client ID"
+    },
+    "agent_id": {
+      "type": "string",
+      "description": "Agent responsible for follow-up"
+    },
+    "follow_up_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Scheduled follow-up date"
+    },
+    "title": {
+      "type": "string",
+      "description": "Follow-up title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Follow-up details"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending",
+      "description": "Follow-up status"
+    },
+    "completed_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When follow-up was completed"
+    }
+  },
+  "required": [
+    "client_id",
+    "agent_id",
+    "follow_up_date",
+    "title"
+  ]
+}

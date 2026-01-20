@@ -1,0 +1,151 @@
+{
+  "properties": [
+    {
+      "id": "prop_1",
+      "title": "Luxury 1-Bed Apartment in DHA Phase 6",
+      "location": "DHA Phase 6",
+      "property_type": "apartment",
+      "price": 25000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768838601446
+    },
+    {
+      "id": "prop_2",
+      "title": "5 Marla House in DHA Phase 7",
+      "location": "DHA Phase 7",
+      "property_type": "house",
+      "price": 45000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768838501446
+    },
+    {
+      "id": "prop_3",
+      "title": "Spacious 3-Bed House in DHA Phase 5",
+      "location": "DHA Phase 5",
+      "property_type": "house",
+      "price": 65000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768838401446
+    },
+    {
+      "id": "prop_4",
+      "title": "Modern 2-Bed Apartment in DHA Phase 8",
+      "location": "DHA Phase 8",
+      "property_type": "apartment",
+      "price": 35000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768838301446
+    },
+    {
+      "id": "prop_5",
+      "title": "Commercial Plot in DHA Phase 1",
+      "location": "DHA Phase 1",
+      "property_type": "commercial",
+      "price": 80000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768838201446
+    },
+    {
+      "id": "prop_6",
+      "title": "10 Marla House in DHA Phase 6",
+      "location": "DHA Phase 6",
+      "property_type": "house",
+      "price": 75000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768838101446
+    },
+    {
+      "id": "prop_7",
+      "title": "Studio Apartment in Creek Vista",
+      "location": "Creek Vista",
+      "property_type": "apartment",
+      "price": 18000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768838001446
+    },
+    {
+      "id": "prop_8",
+      "title": "Luxury Penthouse in Emaar Crescent Bay",
+      "location": "Emaar Crescent Bay",
+      "property_type": "apartment",
+      "price": 120000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768837901446
+    },
+    {
+      "id": "prop_9",
+      "title": "4 Marla Plot in DHA Phase 2",
+      "location": "DHA Phase 2",
+      "property_type": "plot",
+      "price": 22000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768837801446
+    },
+    {
+      "id": "prop_10",
+      "title": "Duplex House in DHA Phase 4",
+      "location": "DHA Phase 4",
+      "property_type": "house",
+      "price": 55000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768837701446
+    },
+    {
+      "id": "prop_11",
+      "title": "Office Space in DHA Phase 8",
+      "location": "DHA Phase 8",
+      "property_type": "commercial",
+      "price": 45000000,
+      "featured": false,
+      "images": [],
+      "created_date": 1768837601446
+    },
+    {
+      "id": "prop_12",
+      "title": "1 Kanal House in DHA Phase 5",
+      "location": "DHA Phase 5",
+      "property_type": "house",
+      "price": 95000000,
+      "featured": true,
+      "images": [],
+      "created_date": 1768837501446
+    }
+  ],
+  "agents": [
+    {
+      "id": "agent_1",
+      "name": "Ali Khan",
+      "email": "ali@example.com"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Sana",
+      "feedback": "Great service",
+      "rating": 5,
+      "featured": true
+    }
+  ],
+  "inquiries": [],
+  "reviews": [],
+  "users": [
+    {
+      "id": "user_1",
+      "email": "admin@example.com",
+      "role": "admin",
+      "name": "Admin",
+      "password": "password"
+    }
+  ]
+}

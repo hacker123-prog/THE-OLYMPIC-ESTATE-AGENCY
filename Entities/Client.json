@@ -1,0 +1,93 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Client's full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "client_type": {
+      "type": "string",
+      "enum": [
+        "buyer",
+        "seller",
+        "renter"
+      ],
+      "description": "Type of client"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "lead",
+        "active",
+        "closed",
+        "inactive"
+      ],
+      "default": "lead",
+      "description": "Client status"
+    },
+    "assigned_agent_id": {
+      "type": "string",
+      "description": "ID of assigned agent"
+    },
+    "assigned_agent_name": {
+      "type": "string",
+      "description": "Name of assigned agent"
+    },
+    "budget_min": {
+      "type": "number",
+      "description": "Minimum budget"
+    },
+    "budget_max": {
+      "type": "number",
+      "description": "Maximum budget"
+    },
+    "preferred_locations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Preferred locations"
+    },
+    "property_requirements": {
+      "type": "string",
+      "description": "Specific property requirements"
+    },
+    "notes": {
+      "type": "string",
+      "description": "General notes about the client"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Client tags for segmentation"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "website",
+        "referral",
+        "social_media",
+        "walk_in",
+        "phone",
+        "other"
+      ],
+      "description": "Lead source"
+    }
+  },
+  "required": [
+    "full_name",
+    "phone",
+    "client_type"
+  ]
+}

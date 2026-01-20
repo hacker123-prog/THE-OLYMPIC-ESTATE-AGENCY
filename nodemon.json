@@ -1,0 +1,8 @@
+{
+  "watch": ["server"],
+  "ext": "js",
+  "ignore": [".nodemonignore"],
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
